@@ -1617,4 +1617,9 @@ export interface FeatureToggles {
   * @default false
   */
   analyticsFramework?: boolean;
+  /**
+  * Enable threaded commenting on dashboards and panels
+  * @default false
+  */
+  enableDashboardComments?: boolean;
 }
