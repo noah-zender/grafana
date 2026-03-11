@@ -873,4 +873,8 @@ const (
 	// FlagAnalyticsFramework
 	// Enables new analytics framework
 	FlagAnalyticsFramework = "analyticsFramework"
+
+	// FlagEnableDashboardComments
+	// Enable threaded commenting on dashboards and panels
+	FlagEnableDashboardComments = "enableDashboardComments"
 )

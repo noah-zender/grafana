@@ -2563,6 +2563,13 @@ var (
 			HideFromDocs: true,
 			Expression:   "false",
 		},
+		{
+			Name:        "enableDashboardComments",
+			Description: "Enable threaded commenting on dashboards and panels",
+			Stage:       FeatureStageExperimental,
+			Owner:       grafanaDashboardsSquad,
+			Expression:  "false",
+		},
 	}
 )
 
