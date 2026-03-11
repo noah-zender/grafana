@@ -1655,6 +1655,19 @@
     },
     {
       "metadata": {
+        "name": "enableDashboardComments",
+        "resourceVersion": "1773212757558",
+        "creationTimestamp": "2026-03-11T07:05:57Z"
+      },
+      "spec": {
+        "description": "Enables threaded comments on dashboards and panels",
+        "stage": "experimental",
+        "codeowner": "@grafana/dashboards-squad",
+        "expression": "false"
+      }
+    },
+    {
+      "metadata": {
         "name": "enableDashboardEmptyExtensions",
         "resourceVersion": "1771434338561",
         "creationTimestamp": "2025-10-13T07:03:13Z"
