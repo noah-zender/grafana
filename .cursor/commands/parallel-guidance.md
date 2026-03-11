@@ -1,0 +1,1 @@
+# Structure in a way that maximized parallelism so multiple devs can work on different parts if possible. Include a dag/dep tree at the end so I know exactly what order I can run these. Prefix the todo list so I know exactly how to distribute each task
